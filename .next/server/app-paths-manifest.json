@@ -1,0 +1,5 @@
+{
+  "/journal/page": "app/journal/page.js",
+  "/progression/page": "app/progression/page.js",
+  "/conseils/page": "app/conseils/page.js"
+}
